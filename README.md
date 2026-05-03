@@ -1,0 +1,1 @@
+A front-end gallery project showcasing responsive design principles. It utilizes CSS Flexbox for a dynamic grid and custom-styled horizontal scrollbars to provide an intuitive user interface for commercial photography displays.
