@@ -1,0 +1,388 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 10px;
+    background: #f4f7f6;
+    color: #333;
+}
+
+/* --- Header & Navigation --- */
+
+header {
+    padding: 40px;
+    text-align: center;
+    background: #2c3e50;
+    color: white;
+    border-radius: 8px 8px 0 0;
+}
+
+header h1 {
+    font-size: 40px;
+    color: #a3d2ca;
+    margin-bottom: 10px;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+}
+
+header h4 {
+    font-weight: 300;
+    letter-spacing: 2px;
+    color: #e0e0e0;
+
+}
+
+nav {
+    background-color: #34495e;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    flex-direction: row;
+}
+
+nav a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 20px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:last-child {
+    margin-left: auto;
+}
+
+nav a:hover {
+    background-color: #a3d2ca;
+    color: #2c3e50;
+}
+
+/* --- Layout Columns --- */
+
+.row {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: flex-start;
+}
+
+aside {
+    flex: 1; 
+    padding-right: 10px;
+    position: sticky;
+    top: 5%;
+    width: 25%;
+    z-index: 500;
+    min-width: 150px
+}
+
+
+
+main {
+    flex: 3;
+    width: 50%;
+}
+
+.rightcolumn {
+    flex: 1.5;
+    width: 25%;
+    padding-left: 10px;
+}
+
+/* --- Cards & Sections --- */
+
+.card, .card2, .card3, section {
+    background-color: white;
+    padding: 25px;
+    margin-top: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.card3 {
+    width: 100%;
+    box-sizing: border-box;
+    overflow-x: hidden;
+}
+
+
+/* Sidebar Links */
+
+ul {
+    list-style-type: none;
+    margin: 10px 0;
+    padding: 0;
+}
+
+li a {
+    display: block;
+    color: #555;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-bottom: 1px solid #eee;
+    transition: 0.3s;
+}
+
+li a:hover {
+    background-color: #f0f4f3;
+    color: #4a7c7a;
+    padding-left: 25px;
+}
+
+/* --- Gallery Section --- */
+
+.row#mid {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 20px;
+    display: block;
+}
+
+.row#mid h3 {
+
+    margin-bottom: 20px;
+    color: #2c3e50;
+    border-bottom: 2px solid #a3d2ca;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+/* --- Gallery & Scroll --- */
+
+.scroll {
+    display: flex;          
+    flex-wrap: nowrap;      
+    overflow-x: auto;      
+    overflow-y: hidden;    
+    gap: 15px;          
+    padding: 15px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    -webkit-overflow-scrolling: touch;
+}
+
+/* Kotak Gallery */
+
+div.gallery {
+    flex: 0 0 250px;        
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background-color: white;
+    transition: 0.3s;
+    display: flex;        
+    flex-direction: column;
+}
+
+div.gallery:hover {
+    border-color: #a3d2ca;  
+    transform: translateY(-5px);
+}
+
+div.gallery img {
+    width: 100%;        
+    height: 180px;        
+    object-fit: cover;      
+    border-radius: 10px 10px 0 0;
+}
+
+div.desc {
+    padding: 10px;
+    text-align: center;
+    white-space: normal;  
+    font-size: 13px;
+    color: #444;
+}
+
+/* Scrollbar */
+
+.scroll::-webkit-scrollbar {
+    height: 8px;
+}
+
+.scroll::-webkit-scrollbar-thumb {
+    background: #a3d2ca;  
+    border-radius: 10px;
+}
+
+.scroll::-webkit-scrollbar-track {
+    background: #eee;
+}
+
+/* --- Figure & Images --- */
+
+.fakeimg {
+    background-color: #f0f0f0;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+figcaption {
+    margin-top: 10px;
+    color: #5d6d7e;
+    font-size: 0.9em;
+    line-height: 1.5;
+}
+
+/* --- Form Elements --- */
+
+fieldset {
+    border: 1px solid #a3d2ca;
+    border-radius: 8px;
+    padding: 15px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+legend h2 {
+    color: #4a7c7a;
+    padding: 0 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    border: none;
+    table-layout: fixed;
+}
+
+table td {
+    padding: 12px;
+    border: none;
+}
+
+input[type="text"], input[type="email"], input[type="tel"], input[type="datetime-local"], select, textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background-color: #fcfcfc;
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    border-color: #a3d2ca;
+    box-shadow: 0 0 5px rgba(163, 210, 202, 0.5);
+}
+
+.button input {
+    padding: 10px 25px;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+input[type="submit"] {
+    background-color: #4a7c7a;
+    color: white;
+}
+
+input[type="submit"]:hover {
+    background-color: #345e5c;
+}
+
+input[type="reset"] {
+    background-color: #ddd;
+}
+
+input[type="reset"]:hover {
+    background-color: #bbb;
+}
+
+/* --- Footer & Details --- */
+
+.kotak {
+    width: 100%;
+    padding: 20px;
+    border: 2px dashed #a3d2ca;
+    background: #fff;
+    margin-top: 20px;
+    text-align: center;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.kotak a {
+    color: #4a7c7a;
+    padding: 10px 10px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.kotak a:hover {
+    background-color: #f0f4f3;
+    color: #2c3e50;
+    border-radius: 10px;
+}
+
+summary {
+    cursor: pointer;
+    font-weight: bold;
+    color: #4a7c7a;
+    transition: 0.3s;
+}
+
+section.kotak:hover {
+    summary {
+        color: #2c4f4e;
+        transition: 0.3s;
+    }
+    background-color: #f0f4f3dc;
+    transition: 0.3s;
+}
+
+footer {
+    padding: 30px;
+    text-align: center;
+    background: #2c3e50;
+    color: white;
+    margin-top: 30px;
+    border-radius: 8px 8px 0 0;
+}
+
+/* --- Responsive --- */
+
+
+@media screen and (max-width: 800px) {
+    .row {
+        flex-wrap: wrap;
+    }
+
+
+    aside, main, .rightcolumn {
+        flex: 0 0 100%; 
+        width: 100%;
+        padding: 0;
+        position: static;
+    }
+
+
+    table, thead, tbody, th, td, tr {
+        display: block; 
+    }
+
+    table td {
+        width: 100%;
+        padding: 5px 0; 
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    input[type="datetime-local"],
+    select,
+    textarea {
+        width: 100% !important; 
+    }
+}
+
+

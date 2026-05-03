@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Layout dan CSS</title>
+    <link rel="stylesheet" href="css/one.css">
+</head>
+<body>
+    <header>
+        <h1>Capturing Moments, Serenity Photography</h1>
+        <h4>Capturing the Essence of Nature & Wildlife</h4>
+    </header>
+    
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Product</a>
+        <a href="#">Contact Us</a>
+        <a href="https://www.dicoding.com/users/lathifah_putri_abtsz/academies" style="float:right">Dicoding</a>
+    </nav>
+
+    <div class="row">
+        <aside>
+            <div class="card2">
+                <h2>Explore <img src="img/compass.png" width="18px"></h2>
+                <ul>
+                    <li><a href="#top">About Us</a></li>
+                    <li><a href="#mid">Gallery</a></li>
+                    <li><a href="#form">Request for partnership</a></li>
+                    <li><a href="#bottom">Contact Details</a></li>
+                </ul>
+            </div>
+        </aside>
+    
+        <main>
+            <article class="card" id="top">
+                <h2>Whispers of the Wild: My Photography Philosophy</h2>
+                <h5>Portfolio Showcase,<time datetime="2026-04-20"> 20 April, 2026</time></h5>
+                <figure class="fakeimg">
+                    <img src="img/penguin.jpg" alt="Penguin" width="100%">
+                    <figcaption><i>Penguins are flightless aquatic birds that spend half of their lives on land and the other half in the oceans, where they are highly adapted for swimming.</i></figcaption>
+                </figure>
+                <br>
+                <p><strong>Capturing the Unseen Moments</strong></p>
+                <p>
+                    Photography is more than just clicking a shutter; it is about waiting for the perfect moment when nature reveals its true character. At <strong>Serenity Photography</strong>, I specialize in capturing the quiet, soulful expressions of animals and the breathtaking stillness of natural landscapes. Every creature, from a tiny garden bird to a loyal house pet, has a story that deserves to be told through a lens of respect and patience.
+                </p>
+                <p>
+                    I believe that the best photos are not staged. They happen when the light hits a forest floor just right, or when a pet looks at its owner with pure, unfiltered devotion. My work focuses on minimalist compositions and natural lighting to ensure that the subject—the raw beauty of the wild—remains the true hero of every frame.
+                </p>
+                <p>
+                    Whether I am trekking through local trails to find the perfect sunrise or spending hours getting to know a pet's personality before a session, my goal is the same: to provide you with a piece of art that brings a sense of <em>serenity</em> into your home or office. Explore my latest work below and see how we can bring the beauty of the outdoors into your life.
+                </p>
+            </article>
+
+            <section class="row" id="mid">
+                <h3>Gallery</h3>
+                <div class="scroll">
+                    <div class="gallery">
+                    <a target="_blank" href="img/bird.jpg">
+                        <img 
+                        src="img/bird.jpg" 
+                        alt="Bird" 
+                        width="800"
+                        height="400">
+                    </a>
+                    <div class="desc">A vibrant Dusky Lory enjoying its meal.</div>
+                </div>
+
+                    <div class="gallery">
+                        <a target="_blank" href="img/elang.jpg">
+                            <img 
+                            src="img/elang.jpg" 
+                            alt="Elang" 
+                            width="800"
+                            height="400">
+                        </a>
+                        <div class="desc">A majestic hawk perched amidst lush tropical greenery.</div>
+                    </div>
+
+                    <div class="gallery">
+                        <a target="_blank" href="img/tiger.jpg">
+                            <img 
+                            src="img/tiger.jpg" 
+                            alt="Tiger"
+                            width="800"
+                            height="400">
+                        </a>
+                        <div class="desc">A majestic Sumatran tiger resting in the wild.</div>
+                    </div>
+
+                    <div class="gallery">
+                        <a target="_blank" href="img/penguin2.jpg">
+                            <img 
+                            src="img/penguin2.jpg" 
+                            alt="Penguin"
+                            width="800"
+                            height="400">
+                        </a>
+                        <div class="desc">A penguin swimming gracefully underwater.</div>
+                    </div>
+            </section>
+
+
+
+            <section class="form">
+                <div class="card3" id="form">
+                    <fieldset>
+                        <legend><h2>Request for Partnership</h2></legend>
+                        <form action="#" method="POST" target="_blank" enctype="multipart/form-data">
+                            <table border="1" cellspacing="0" cellpadding="8">
+                                <tr>
+                                    <td><label>Name </label></td>
+                                    <td><input type="text" name="name" placeholder="Your name.."required></td>
+                                </tr>
+                                <tr>
+                                    <td><label>Address </label></td>
+                                    <td><textarea type="text" name="address" placeholder="Your address.." rows="2" cols="50" required></textarea></td>
+                                </tr>
+                                <tr>
+                                    <td><label>Email </label></td>
+                                    <td><input type="email" name="email" inputmode="email" placeholder="example@email.com" required></td>
+                                </tr>
+                                <tr>
+                                    <td><label>WhatsApp Number </label></td>
+                                    <td><input type="tel" name="phone" pattern="(\+62|0)8[0-9]{8,11}" inputmode="numeric" placeholder="089XXXXXXXXX" required></td>
+                                </tr>
+                                <tr>
+                                    <td><label>Sex / Gender </label></td>
+                                    <td>
+                                        <input type="radio" name="gender" value="male" required> Male
+                                        <input type="radio" name="gender" value="female" required> Female
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td><label>Field of Cooperation</label></td>
+                                    <td>
+                                        <input type="checkbox" name="cooperation[]" value="multimedia" required> Multimedia 
+                                        <input type="checkbox" name="cooperation[]" value="website" required> Website Development
+                                        <input type="checkbox" name="cooperation[]" value="fintech" required> Fintech
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td><label>Cooperation Proposal File</label></td>
+                                    <td><input type="file" name="proposal" accept=".pdf,.doc,.docx" required></td>
+                                </tr>
+                                <tr>
+                                    <td><label>Proposed Date</label></td>
+                                    <td><input type="datetime-local" name="proposed_date" required></td>
+                                </tr>
+                                <tr>
+                                    <td><label>Residence</label></td>
+                                    <td>
+                                        <select name="residence" required>
+                                            <option value="" selected disabled>-Select Residence-</option>
+                                            <option value="yogyakarta">Yogyakarta</option>
+                                            <option value="jakarta">Jakarta</option>
+                                            <option value="bandung">Bandung</option>
+                                            <option value="surabaya">Surabaya</option>
+                                        </select>
+                                    </td>
+                                </tr>
+                            </table>
+                            <center>
+                                <div class="button">
+                                    <input type="submit" value="Submit">
+                                    <input type="reset" value="Reset"> 
+                                </div>
+                            </center>
+                        </form>
+                    </fieldset>
+                </div>
+            </section>
+        </main>
+
+        
+
+        <div class="rightcolumn">
+            <div class="card">
+                <h2>About Me</h2>
+                <figure class="fakeimg">
+                    <img src="img/me.jpg" alt="Ayya" width="100%">
+                    <figcaption><i>Photographer & Content Creator</i></figcaption>
+                </figure>
+                <p>Name : Lathifah Putri Ayuningtyas</p>
+                <p>I am <b>Lathifah Putri Ayuningtyas</b>, the photographer behind Serenity. I spend my time exploring the outdoors and waiting for those rare, candid moments when animals reveal their true character. I don't just take pictures; I preserve serenity.</p>
+
+            </div>
+        </div>
+    </div>
+
+
+    <section class="kotak" id="bottom">
+        <details>
+        <summary>Click to view Contact Details</summary>
+        <p>Email : <a href="mailto:l.putri@students.amikom.ac.id">contact@serenity.com</a></p>
+        <p>Phone : +62 812 345 678</p>
+        <p>Address : Jl. Serenity No. 123, Yogyakarta</p>
+        <p>Instagram : <a href="https://www.instagram.com/ayyaknow" target="_blank">@ayyaknow</a></p>
+        <p>Tiktok : <a href="#" target="_blank">@serenityphotography</a></p>
+        <p>Twitter : <a href="#" target="_blank">@serenityphotography</a></p>
+        </details>
+    </section>
+
+    <footer>
+        <h4>&copy; 2023 Serenity. All rights reserved.</h4>
+    </footer>
+</body>
+</html>
